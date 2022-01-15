@@ -1,5 +1,6 @@
 <p align="center">
-  <a href="https://superagency.io"><img src="https://api-optimizedv2.netlify.app/SuperSaaS/SuperSaaSFastAPI.png" alt="SuperSaaSFastAPI"></a>
+  <img src="https://api-optimizedv2.netlify.app/SuperSaaS/SuperSaaSFastAPI.png" alt="SuperSaaSFastAPI">
+  <a href="https://superagency.io"></a>
 </p>
 <p align="center">
     <em>Python SaaS Boilerplate for building Software-as-Service (SAAS) apps with FastAPI, Vue.js & Tailwind</em>
